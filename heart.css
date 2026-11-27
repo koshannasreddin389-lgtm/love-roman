@@ -1,12 +1,12 @@
 :root{--heart-size:min(19vw,210px)}
+.cosmos-art .heart-3d{width:var(--heart-size);height:var(--heart-size);position:relative;z-index:4;display:grid;place-items:center;transform-style:preserve-3d;animation:heartFloat 4s ease-in-out infinite}
 .cosmos-art .heart-halo{filter:drop-shadow(0 0 32px rgba(255,138,213,.42))}
-.cosmos-art .heart-3d{width:var(--heart-size);height:var(--heart-size);position:relative;z-index:4;display:grid;place-items:center;transform-style:preserve-3d;filter:drop-shadow(0 24px 34px rgba(0,0,0,.38));animation:heartFloat 4s ease-in-out infinite}
-.cosmos-art .heart-shape{position:absolute;width:calc(var(--heart-size)*.72);height:calc(var(--heart-size)*.72);left:50%;top:50%;transform:translate(-50%,-33%) rotate(-45deg);border-radius:0 0 14% 18%;background:linear-gradient(135deg,#ffd3ef 0%,#ff78c8 38%,#a980ff 76%,#7e66db 100%);box-shadow:inset 12px 10px 24px rgba(255,255,255,.24),inset -16px -18px 28px rgba(87,51,173,.30),0 0 34px rgba(255,138,213,.44);animation:heartPulse 2.8s ease-in-out infinite}
+.cosmos-art .heart-shape{position:absolute;width:calc(var(--heart-size)*.72);height:calc(var(--heart-size)*.72);left:50%;top:53%;transform:translate(-50%,-50%) rotate(-45deg);border-radius:0 0 14% 18%;transform-origin:center center;background:linear-gradient(135deg,#ffd3ef 0%,#ff78c8 38%,#a980ff 76%,#7e66db 100%);box-shadow:inset 12px 10px 24px rgba(255,255,255,.24),inset -16px -18px 28px rgba(87,51,173,.30),0 0 34px rgba(255,138,213,.44);animation:heartPulse 2.8s ease-in-out infinite}
 .cosmos-art .heart-shape::before,.cosmos-art .heart-shape::after{content:"";position:absolute;width:100%;height:100%;border-radius:50%;background:inherit}
 .cosmos-art .heart-shape::before{left:-50%;top:0}
 .cosmos-art .heart-shape::after{left:0;top:-50%}
-.cosmos-art .heart-glint{position:absolute;z-index:5;width:24%;height:42%;left:34%;top:25%;border-radius:50%;transform:rotate(-38deg);background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,255,255,0) 62%);pointer-events:none}
+.cosmos-art .heart-glint{position:absolute;z-index:5;width:18%;height:36%;left:35%;top:23%;border-radius:50%;transform:rotate(-38deg);background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,255,255,0) 62%);pointer-events:none}
 @keyframes heartFloat{0%,100%{transform:translateY(0) rotateX(0deg) rotateY(0deg)}50%{transform:translateY(-10px) rotateX(4deg) rotateY(-4deg)}}
-@keyframes heartPulse{0%,100%{scale:1}50%{scale:1.035}}
+@keyframes heartPulse{0%,100%{scale:1}50%{scale:1.025}}
 @media(max-width:850px){:root{--heart-size:min(50vw,230px)}}
 @media(prefers-reduced-motion:reduce){.cosmos-art .heart-3d,.cosmos-art .heart-shape{animation:none!important}}
